@@ -7,7 +7,12 @@ An interactive public health dashboard built with Python, Jupyter, and Voilà th
 ---
 
  ## Dashboard Preview
-![Dashboard Preview](assets/dashboard_overview.png)
+ * **0:00-0:44:** Overview of 2023-2025 baseline graphs
+ * **0:45-0:49:** Overview of dynamic KPI cards
+ * **0:59-1:02:** Clicking refresh to fetch 2026 UKHSA API data
+ * **1:03-1:29:** Overview of updated graphs and KPI cards to 2026 data
+
+https://github.com/user-attachments/assets/ec6e6568-0b17-4f50-a2c0-66488a13c654
 
 ---
 
