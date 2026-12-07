@@ -1,7 +1,7 @@
 # UK Measles & MMR Vaccination Coverage Dashboard
 An interactive public health dashboard built with Python, Jupyter, and Voilà that tracks measles outbreaks and MMR (Measles, Mumps, and Rubella) vaccination rates across the UK using live data from the **UK Health Security Agency (UKHSA) API**.
 
-[![Binder](https://mybinder.org)](https://2i2c.mybinder.org/v2/gh/shyherm/Measles_MMR_Dashboard/HEAD?urlpath=voila/render/Dashboard_.ipynb)
+[![Binder](https://mybinder.org)](https://mybinder.org/v2/gh/shyherm/Measles_MMR_Dashboard/HEAD?urlpath=voila/render/Dashboard_.ipynb)
 > **Note on Live Demo:** Click the Binder badge above to launch the interactive dashboard. Please allow 30-60 seconds for the free cloud environment to spin up. If Binder experiences a timeout, see the full dashboard preview and feature breakdown below.
 
 ---
