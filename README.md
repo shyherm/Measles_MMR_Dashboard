@@ -38,7 +38,7 @@ Four summary cards at the bottom of the dashboard dynamically update based on th
 ---
 
 ## Tech Stack
-* **Language:** Python 3.__
+* **Language:** Python 3.13
 * **Data Manipulation & API:** `requests`, `pandas`, `numpy`
 * **Visualization & UI:** `matplotlib`, `ipywidgets`, `ipympl`, `mplcursors`
 * **Deployment:** Jupyter Notebook, Voilà, MyBinder
